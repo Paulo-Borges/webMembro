@@ -59,4 +59,11 @@ export class Home implements OnInit {
     })
   }
 
+  deletar(id: number | undefined) {
+    this.serviceUsuario.DeletarMembro(id).subscribe(response => {
+      console.log(response)
+      window.location.reload()
+    })
+  }
+
 }

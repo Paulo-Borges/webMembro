@@ -1,0 +1,42 @@
+<!-- <h1>{{ btnTitulo }}</h1> -->
+
+
+    <input type="hidden" formControlName="id">
+
+    <div>
+        <label for="">Nome:</label>
+        <input type="text" formControlName="nome" placeholder="Insira o nome!" required>
+    </div>
+
+    <div>
+        <label for="">Sobrenome:</label>
+        <input type="text" formControlName="sobrenome " placeholder="Insira o sobrenome!" required>
+    </div>
+
+    <div>
+        <label for="">Departamento:</label>
+        <select id="departamento" formControlName="departamento">
+            <option value="RH">RH</option>
+            <option value="Financeiro">Financeiro</option>
+            <option value="Compras">Compras</option>
+            <option value="AtendimentoZeladoria">AtendimentoZeladoria</option>
+            <option value="Zeladoria">Zeladoria</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="">Turno:</label>
+        <select id="turno" formControlName="turno" required>
+            <option value="Manha">Manha</option>
+            <option value="Tarde">Tarde</option>
+            <option value="Noite">Noite</option>
+            
+        </select>
+
+        <div>
+            <!-- <button type="submit" [disabled]="!membroForm.valid">{{ btnAcao }}</button> -->
+            <button routerLink="">Voltar</button>
+        </div>
+
+
+

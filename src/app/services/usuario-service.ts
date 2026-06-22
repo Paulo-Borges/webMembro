@@ -19,4 +19,11 @@ export class UsuarioService {
   GetMembros(): Observable<ApiResponse<MembroListar[]>> {
     return this.http.get<ApiResponse<MembroListar[]>>(this.ApiUrl);
   }
+
+
+
+  DeletarMembro(id: number | undefined): Observable<ApiResponse<MembroListar[]>> {
+    return this.http.delete<ApiResponse<MembroListar[]>>(`${this.ApiUrl}?Id=${id}`);
+  }
+
 }

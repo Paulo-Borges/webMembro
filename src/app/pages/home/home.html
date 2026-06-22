@@ -37,10 +37,14 @@
                     <button>Detalhes</button>
                 </td>
                 <td>
-                    <button>Excluir</button>
+                    <button (click)="deletar(membro.id)">Excluir</button>
                 </td>
             </tr>
 
+        }@empty {
+            <tr>
+                <td>"Nenhum Cadastro!"</td>
+            </tr>
         }
         
     </tbody>
