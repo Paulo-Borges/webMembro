@@ -1,42 +1,55 @@
-<!-- <h1>{{ btnTitulo }}</h1> -->
 
 
-    <input type="hidden" formControlName="id">
+   <div class="">
+        <h1>Cadastro Usuários</h1>
+        <form [formGroup]="membroForm" (ngSubmit)="submit()" #formDir="ngForm">
+            <div class="">
+                <label for="">Nome:</label>
+                <input type="text"  placeholder="Insira o nome!" formControlName="nome" required>
+            </div>
 
-    <div>
-        <label for="">Nome:</label>
-        <input type="text" formControlName="nome" placeholder="Insira o nome!" required>
-    </div>
+            <div class="">
+                <label for="">Sobrenome:</label>
+                <input type="text"  placeholder="Insira o sobrenome!" formControlName="sobrenome" required>
+            </div>
 
-    <div>
-        <label for="">Sobrenome:</label>
-        <input type="text" formControlName="sobrenome " placeholder="Insira o sobrenome!" required>
-    </div>
+            <div class="">
+                <label for="">Departamento:</label>
+                <select formControlName="departamento">
+                    <option value="Pastor">Pastor</option>
+                    <option value="Lider">Lider</option>
+                    <option value="Presbitero">Presbitero</option>
+                    <option value="Diacono">Diacono</option>
+                    <option value="Diaconisa">Diaconisa</option>
+                    <option value="Tesoureiro">Tesoureiro</option>
+                    <option value="Secretario">Secretario</option>
+                </select>
+            </div>
 
-    <div>
-        <label for="">Departamento:</label>
-        <select id="departamento" formControlName="departamento">
-            <option value="RH">RH</option>
-            <option value="Financeiro">Financeiro</option>
-            <option value="Compras">Compras</option>
-            <option value="AtendimentoZeladoria">AtendimentoZeladoria</option>
-            <option value="Zeladoria">Zeladoria</option>
-        </select>
-    </div>
+            <div class="">
+                <label>Ativo:</label>
+                <select formControlName="ativo">
+                    <option [ngValue]="true">Ativo</option>
+                    <option [ngValue]="false">Inativo</option>
+                </select>
+            </div>
 
-    <div>
-        <label for="">Turno:</label>
-        <select id="turno" formControlName="turno" required>
-            <option value="Manha">Manha</option>
-            <option value="Tarde">Tarde</option>
-            <option value="Noite">Noite</option>
-            
-        </select>
+            <div class="">
+                <label for="">Turno:</label>
+                <select formControlName="turno">
+                    <option value="Manha">Manha</option>
+                    <option value="Tarde">Tarde</option>
+                    <option value="Noite">Noite</option>
+                </select>
+            </div>
 
-        <div>
-            <!-- <button type="submit" [disabled]="!membroForm.valid">{{ btnAcao }}</button> -->
-            <button routerLink="">Voltar</button>
-        </div>
+            <div>
+                <button type="submit" >Cadastrar</button>
+                <a href="" [routerLink]="['/']">Voltar</a>
+            </div>
+        
+        </form>
+   </div>
 
 
 
