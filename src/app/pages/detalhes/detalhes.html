@@ -1,0 +1,37 @@
+@if (membro(); as membroAtual) {
+<div class="">
+    <h1>Detalhes Usuários</h1>
+    <form class="form">
+        <div class="static">
+            <label for="nome">Nome:</label>
+            <input id="nome" type="text" placeholder="Insira o nome!" [value]="membroAtual.nome" disabled>
+        </div>
+
+        <div class="static">
+            <label for="sobrenome">Sobrenome:</label>
+            <input id="sobrenome" type="text" placeholder="Insira o sobrenome!" [value]="membroAtual.sobrenome" disabled>
+        </div>
+
+        <div class="static">
+            <label for="departamento">Departamento:</label>
+            <input id="departamento" type="text" [value]="membroAtual.departamento" disabled>
+        </div>
+
+        <div class="static">
+            <label for="ativo">Ativo:</label>
+            <input id="ativo" type="text" [value]="membroAtual.ativo ? 'Ativo' : 'Inativo'" disabled>
+        </div>
+
+        <div class="static">
+            <label for="turno">Turno:</label>
+            <input id="turno" type="text" [value]="membroAtual.turno" disabled>
+        </div>
+
+        <div class="formBtn">
+            <a [routerLink]="['/']">Voltar</a>
+        </div>
+    </form>
+</div>
+} @else {
+    <p>Carregando...</p>
+}

@@ -1,0 +1,48 @@
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form label {
+    font-size: 2rem;
+}
+.static {
+    display: flex;
+    flex-direction: column;
+}
+
+.static .options {
+    font-size: 2rem;
+}
+.formBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 5px;
+    border-radius: 6px;
+    background: transparent;
+    font-size: 1.5rem;
+
+}
+
+.formBtn a {
+    display: flex;
+    padding: 10px 80px;
+    /* width: 70%; */
+    text-decoration: none;
+    background: aquamarine;
+    border-radius: 6px;
+
+}
+.formBtn button {
+    display: flex;
+    padding: 15px 70px;
+
+    /* width: 70%; */
+    border-radius: 6px;
+
+}

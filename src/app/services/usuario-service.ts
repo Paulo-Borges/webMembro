@@ -30,4 +30,9 @@ export class UsuarioService {
     return this.http.post<ApiResponse<MembroListar[]>>(this.ApiUrl,membro)
   }
 
+  GetMembroId(id: number): Observable<ApiResponse<MembroListar>> {
+    return this.http.get<ApiResponse<MembroListar>>(`${this.ApiUrl}/${id}`);
+
+  }
+
 }

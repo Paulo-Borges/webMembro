@@ -1,0 +1,27 @@
+.form {
+    display: flex;
+    flex-direction: column;
+}
+.form input,
+.form label {
+    font-size: 2rem;
+}
+.static {
+    display: flex;
+    flex-direction: column;
+}
+
+.formBtn {
+    padding: 15px;
+    margin-top: 5px;
+    border-radius: 6px;
+    background: aquamarine;
+    font-size: 1.5rem;
+
+}
+
+.formBtn a {
+    display: flex;
+    text-decoration: none;
+    background: aquamarine;
+}

@@ -1,21 +1,21 @@
 
 
    <div class="">
-        <h1>Cadastro Usuários</h1>
+        <h1> Usuários </h1>
         <form [formGroup]="membroForm" (ngSubmit)="submit()" #formDir="ngForm">
-            <div class="">
+            <div class="static">
                 <label for="">Nome:</label>
-                <input type="text"  placeholder="Insira o nome!" formControlName="nome" required>
+                <input type="text"  placeholder="Insira o nome!" formControlName="nome">
             </div>
 
-            <div class="">
+            <div class="static">
                 <label for="">Sobrenome:</label>
-                <input type="text"  placeholder="Insira o sobrenome!" formControlName="sobrenome" required>
+                <input type="text"  placeholder="Insira o sobrenome!" formControlName="sobrenome">
             </div>
 
-            <div class="">
+            <div class="static">
                 <label for="">Departamento:</label>
-                <select formControlName="departamento">
+                <select formControlName="departamento" class="options">
                     <option value="Pastor">Pastor</option>
                     <option value="Lider">Lider</option>
                     <option value="Presbitero">Presbitero</option>
@@ -26,24 +26,24 @@
                 </select>
             </div>
 
-            <div class="">
+            <div class="static">
                 <label>Ativo:</label>
-                <select formControlName="ativo">
+                <select formControlName="ativo" class="options">
                     <option [ngValue]="true">Ativo</option>
                     <option [ngValue]="false">Inativo</option>
                 </select>
             </div>
 
-            <div class="">
+            <div class="static">
                 <label for="">Turno:</label>
-                <select formControlName="turno">
+                <select formControlName="turno" class="options">
                     <option value="Manha">Manha</option>
                     <option value="Tarde">Tarde</option>
                     <option value="Noite">Noite</option>
                 </select>
             </div>
 
-            <div>
+            <div class="formBtn">
                 <button type="submit" >Cadastrar</button>
                 <a href="" [routerLink]="['/']">Voltar</a>
             </div>

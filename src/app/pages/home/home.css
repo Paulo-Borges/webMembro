@@ -1,0 +1,48 @@
+.funcionario-box {
+    display: flex;
+    flex-direction: column;
+}
+.funcionario-box button {
+    background-color: aquamarine;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 1.5rem;
+}
+.input-box {
+    display: flex;
+    flex-direction: column;
+
+}
+.input-box label {
+    font-size: 1.8rem;
+    
+
+}
+.input-box input {
+    padding: 15px 25px;
+
+}
+.input-box input::placeholder {
+    font-size: 1.5rem;
+
+}
+
+.thead th {
+    font-size: 1.5rem;
+
+}
+td.img {
+    padding-right: 20px;
+}
+.tbody  {
+
+}
+.tbody td {
+    font-size: 1.2rem;
+    border: 1px solid rgba(169, 208, 241, 0.432);
+
+}
+.tbody button {
+    font-size: 1.2rem;
+
+}

@@ -9,7 +9,8 @@
 
 <table class="table">
     <thead>
-        <tr>
+        <tr class="thead">
+            <th></th>
             <th></th>
             <th>Nome</th>
             <th>Sobrenome</th>
@@ -21,23 +22,30 @@
     <tbody>
 
         @for (membro of membros; track membro.id) {
-            <tr>
-                <td>
+            <tr class="tbody">
+                <td class="img">
                 @if(membro.ativo) {     
-                        <img src="iconBorges.svg" style="width: 20px; height: 20px;" >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="aquamarine" class="bi bi-record2" viewBox="0 0 16 16">
+                        <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8m0 1A5 5 0 1 0 8 3a5 5 0 0 0 0 10"/>
+                        <path d="M10 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/>
+                      </svg>
                 } @else {
-                    <img src="discord.svg" style="width: 20px; height: 20px;" >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="red" class="bi bi-record2" viewBox="0 0 16 16">
+                        <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8m0 1A5 5 0 1 0 8 3a5 5 0 0 0 0 10"/>
+                        <path d="M10 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/>
+                      </svg>
                 }
             </td>
+                <td style="padding-right: 10px;">{{ membro.id }}</td>
                 <td>{{ membro.nome }}</td>
                 <td>{{ membro.sobrenome }}</td>
                 <td>{{ membro.departamento }}</td>
                 <td>
-                    <button>Editar</button>
-                    <button>Detalhes</button>
+                    <button [routerLink]="['/editar', membro.id]">Editar</button>
+                    <button [routerLink]="['/detalhes', membro.id]" >Detalhes</button>
                 </td>
                 <td>
-                    <button (click)="deletar(membro.id)">Excluir</button>
+                    <button (click)="deletar(membro.id)" style="padding-left: 10px;">Excluir</button>
                 </td>
             </tr>
 
