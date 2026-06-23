@@ -1,0 +1,22 @@
+.footer {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.nav a:hover {
+    color: #df1616;
+}
+
+.nav {
+    background: #464444;
+    color: #fff;
+
+}
+.nav a {
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+
+}

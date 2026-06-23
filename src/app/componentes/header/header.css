@@ -1,0 +1,25 @@
+.flex {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.nav a:hover {
+    color: #df1616;
+}
+
+.nav {
+    list-style: none;
+    text-decoration: none;
+    background: #464444;
+    color: #fff;
+
+}
+
+.nav a {
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+
+}
