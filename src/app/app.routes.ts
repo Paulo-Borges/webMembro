@@ -5,8 +5,9 @@ import { Editar } from './pages/editar/editar';
 import { Detalhes } from './pages/detalhes/detalhes';
 
 export const routes: Routes = [
-    {path: 'cadastro', component: Cadastro },
-    {path: '', component: Home },
-    {path: 'editar/:id', component: Editar },
-    {path: 'detalhes/:id', component: Detalhes }
+  { path: '', redirectTo: 'home', pathMatch: 'full' },
+  { path: 'cadastro', component: Cadastro },
+  { path: 'home', component: Home },
+  { path: 'editar/:id', component: Editar },
+  { path: 'detalhes/:id', component: Detalhes },
 ];
