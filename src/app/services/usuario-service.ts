@@ -9,7 +9,6 @@ import { ApiResponse } from '../Models/Response';
   providedIn: 'root',
 })
 export class UsuarioService {
-
   // ApiUrl = environment.UrlApi;
 
   private ApiUrl = `${environment.UrlApi}/Membro`;
@@ -20,19 +19,15 @@ export class UsuarioService {
     return this.http.get<ApiResponse<MembroListar[]>>(this.ApiUrl);
   }
 
-
-
   DeletarMembro(id: number | undefined): Observable<ApiResponse<MembroListar[]>> {
     return this.http.delete<ApiResponse<MembroListar[]>>(`${this.ApiUrl}?Id=${id}`);
   }
 
   criarMembro(membro: MembroListar): Observable<ApiResponse<MembroListar[]>> {
-    return this.http.post<ApiResponse<MembroListar[]>>(this.ApiUrl,membro)
+    return this.http.post<ApiResponse<MembroListar[]>>(this.ApiUrl, membro);
   }
 
   GetMembroId(id: number): Observable<ApiResponse<MembroListar>> {
     return this.http.get<ApiResponse<MembroListar>>(`${this.ApiUrl}/${id}`);
-
   }
-
 }

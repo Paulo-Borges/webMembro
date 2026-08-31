@@ -1,6 +1,5 @@
 export const environment = {
-    UrlApi: "https://localhost:7244/api"
+  UrlApi: '/api',
 
-    // UrlApi: "https://localhost:7244/api/Membro"
-
+  // UrlApi: "https://localhost:7244/api/Membro"
 };
